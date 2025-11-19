@@ -19,4 +19,4 @@ let fizzBuzz = function (n) {
         }
     }
 }
-    console.log(fizzBuzz(100));
+    console.log(fizzBuzz(1000));
